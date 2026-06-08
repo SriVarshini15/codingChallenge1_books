@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BookSystemTest/BookSystemTest.csproj" />
+  <Project Path="BookApi.csproj" />
+</Solution>
